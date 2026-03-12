@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Boby Rawat 👋
 
-<!--
-**bobyrawat23/bobyrawat23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Data Analyst | Python | SQL | Power BI | Data Visualization
 
-Here are some ideas to get you started:
+I am passionate about transforming raw data into meaningful insights that support business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- SQL
+- Power BI
+- Excel
+- Data Cleaning
+- Data Visualization
+- Machine Learning
+
+## 📊 Featured Projects
+
+### Pizza Sales Dashboard
+Power BI dashboard analyzing pizza sales performance, revenue trends, and top-selling products.
+
+### HR Analytics Prediction
+Machine learning model predicting employee promotion eligibility using Python.
+
+### Bike Demand Prediction
+Predictive model analyzing bike rental demand using weather and time-based features.
+
+### Video Game Sales Analysis
+Data visualization project analyzing global video game sales trends.
+
+## 📜 Certifications
+- Google Data Analytics Professional Certificate
+- Data Analytics Bootcamp
+- Data Science Foundations
+- Introduction to Artificial Intelligence
+
+## 📫 Connect With Me
+LinkedIn: www.linkedin.com/in/boby-rawat-37521b219
